@@ -1,0 +1,16 @@
+databaseChangeLog:
+  - logicalFilePath: store.sql
+  - changeSet:
+      id: 001-store-schema
+      author: dbmsorm
+      changes:
+        - sqlFile:
+            path: changes/001-store-schema.sql
+            relativeToChangelogFile: true
+  - changeSet:
+      id: 002-orders-user-date-index
+      author: dbmsorm
+      changes:
+        - sqlFile:
+            path: changes/002-orders-user-date-index.sql
+            relativeToChangelogFile: true
